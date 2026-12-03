@@ -4,9 +4,17 @@ public class Ball {
     private final String color;
     private final int number;
 
-    public Ball(int number, String color) {
-        this.number = number;
+    public Ball(String color, int number) {
         this.color = color;
+        this.number = number;
+    }
+
+    public String getColor() {
+        return color;
+    }
+
+    public int getNumber() {
+        return number;
     }
 
     @Override

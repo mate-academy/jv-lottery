@@ -10,8 +10,8 @@ public class Lottery {
 
     public Ball getRandomBall() {
         return new Ball(
-                RANDOM.nextInt(MAX_BALL_NUMBER),
-                colorSupplier.getRandomColor()
+                colorSupplier.getRandomColor(),
+                RANDOM.nextInt(MAX_BALL_NUMBER)
         );
     }
 }
