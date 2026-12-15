@@ -1,14 +1,14 @@
 package core.basesyntax;
 
 public enum ColorOfBall {
-    red,
-    green,
-    blue,
-    yellow,
-    orange,
-    purple,
-    brown,
-    gray,
-    black,
-    white
+    RED,
+    GREEN,
+    BLUE,
+    YELLOW,
+    ORANGE,
+    PURPLE,
+    BROWN,
+    GRAY,
+    BLACK,
+    WHITE
 }
