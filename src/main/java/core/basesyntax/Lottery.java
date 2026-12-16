@@ -3,9 +3,14 @@ package core.basesyntax;
 import java.util.Random;
 
 public class Lottery {
-    private int MAX_NUMBER = 100;
+    private static final int MIN_NUMBER = 1;
+    private static final int MAX_NUMBER = 100;
+
+    private final Random random = new Random();
+    private final ColorSupplier colorSupplier = new ColorSupplier();
 
     public Ball getRandomBall() {
-        return new Ball(new ColorSupplier().getRandomColor(), 1 + new Random().nextInt(MAX_NUMBER));
+        int number = random.nextInt(MIN_NUMBER, MAX_NUMBER + 1);
+        return new Ball(colorSupplier.getRandomColor(), number);
     }
 }
