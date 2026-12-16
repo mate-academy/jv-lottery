@@ -4,10 +4,9 @@ import java.util.Random;
 
 public class ColorSupplier {
     private final Random random = new Random();
-    private final int NUMBER_OF_COLORS = ColorOfBall.values().length;
+    private final ColorOfBall[] colors = ColorOfBall.values();
+
     public String getRandomColor() {
-        int index = random.nextInt(NUMBER_OF_COLORS);
-        ColorOfBall color = ColorOfBall.values()[index];
-        return color.name();
+        return colors[random.nextInt(colors.length)].name();
     }
 }
